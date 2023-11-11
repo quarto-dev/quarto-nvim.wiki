@@ -10,7 +10,6 @@ The example hydra can:
 - jump between code cells
 - run code cells
 - run lines of code
-- create new code cells above or below (optionally with the help of LuaSnip)
 
 ## Guide
 
