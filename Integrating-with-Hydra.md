@@ -16,7 +16,7 @@ The example hydra can:
 ### 1) Add hydra as a dependency in your configuration
 ```lua
 {
-    "anuvyklack/hydra.nvim",
+    "nvimtools/hydra.nvim",
 }
 ```
 
